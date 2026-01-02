@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    background-color: #1F2937;
+    color: white;
+    padding: 10% 10%;
+}
+
+#genPwdDiv {
+        border-bottom: 1px solid  #435164;
+}
+
+
+#title {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.greenText {
+    color: #4ADF86;
+}
+
+
+#hint {
+    font-family: 'Arial';
+    font-weight: lighter;
+    color: #D5D4D8;
+}
+
+#genBtn {
+    background-color: #10B981;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+
+
+.pwd {
+    padding: 10px 10px;
+    border-radius: 10px;
+    background-color: #273549;
+    border: none;
+    margin: 20px 15px 5px 0px;
+    color: #4ADF86;
+    font-weight: bold;
+    font-size: large;
+    text-align: center;
+}

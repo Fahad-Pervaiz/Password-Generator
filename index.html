@@ -1,0 +1,22 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div id="genPwdDiv">
+            <h1 id="title">Generate a <span class="greenText">random password</span></h1>
+            <h3 id="hint">Never use an insecure password again.</h3>
+
+            <button id="genBtn" onclick="generatePwd()">Generate passwords</button>
+
+            <input type="number" id="pwd-length" step="1"  max="20"  placeholder="Password Size" class="pwd">
+
+        </div>
+
+
+        <input type="text" id="pwd1-el" onclick="copyClipboard(this)"  class="pwd">
+        <input type="text" id="pwd2-el" onclick="copyClipboard(this)" class="pwd">
+
+        <script src="index.js" defer></script>
+    </body>
+</html>
